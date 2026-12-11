@@ -159,7 +159,7 @@ dependencies = [
 requires-dist = [
     { name = "charmed-hpc-libs", extras = ["ops"] },
     { name = "charmlibs-apt" },
-    { name = "lustre-ops", git = "https://github.com/canonical/lustre-server-operator?subdirectory=lustre-ops&rev=bc5ca48b80df7c9e3a1d948b2b867ae5f372ac4c" },
+    { name = "lustre-ops", git = "https://github.com/canonical/lustre-server-operator?subdirectory=lustre-ops&rev=e98d3b319acaa0fc23913cbbd08f79c01d2545a4" },
     { name = "ops" },
 ]
 
@@ -203,7 +203,7 @@ requires-dist = [
     { name = "coverage", extras = ["toml"], marker = "extra == 'dev'" },
     { name = "flake8", marker = "extra == 'dev'" },
     { name = "jubilant", marker = "extra == 'dev'" },
-    { name = "lustre-ops", git = "https://github.com/canonical/lustre-server-operator?subdirectory=lustre-ops&rev=bc5ca48b80df7c9e3a1d948b2b867ae5f372ac4c" },
+    { name = "lustre-ops", git = "https://github.com/canonical/lustre-server-operator?subdirectory=lustre-ops&rev=e98d3b319acaa0fc23913cbbd08f79c01d2545a4" },
     { name = "ops", specifier = "~=3.10" },
     { name = "ops", extras = ["testing"], marker = "extra == 'dev'" },
     { name = "pydantic", specifier = ">=2" },
@@ -278,10 +278,10 @@ wheels = [
 
 [[package]]
 name = "lustre-ops"
-version = "0.0.1"
-source = { git = "https://github.com/canonical/lustre-server-operator?subdirectory=lustre-ops&rev=bc5ca48b80df7c9e3a1d948b2b867ae5f372ac4c#bc5ca48b80df7c9e3a1d948b2b867ae5f372ac4c" }
+version = "0.1.0"
+source = { git = "https://github.com/canonical/lustre-server-operator?subdirectory=lustre-ops&rev=e98d3b319acaa0fc23913cbbd08f79c01d2545a4#e98d3b319acaa0fc23913cbbd08f79c01d2545a4" }
 dependencies = [
-    { name = "charmlibs-apt" },
+    { name = "charmlibs-systemd" },
     { name = "pydantic" },
     { name = "pyyaml" },
 ]
