@@ -22,9 +22,9 @@ from charms.filesystem_client.v0.filesystem_info import (
     LustreInfo,
     NfsInfo,
 )
-from lustre_ops import lnet, ppa
+from lustre_ops import lnet
 from lustre_ops.constants import LUSTRE_LNET_CONF
-from lustre_ops.errors import LNetError, RepositoryError
+from lustre_ops.errors import LNetError
 
 from utils.constants import (
     BASE_PACKAGES,
@@ -131,12 +131,6 @@ class MountsManager:
 
         if self._pkgs and any(pkg.name in LUSTRE_PACKAGES for pkg in self._pkgs):
             return self._pkgs
-
-        try:
-            ppa.setup_lustre_repository()
-        except RepositoryError as e:
-            _logger.error("failed to add Lustre package repository", exc_info=e)
-            raise Error(str(e)) from e
 
         self._pkgs = [
             apt.DebianPackage.from_system(pkg) for pkg in BASE_PACKAGES + LUSTRE_PACKAGES

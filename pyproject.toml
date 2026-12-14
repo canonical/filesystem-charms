@@ -43,7 +43,7 @@ dev = [
 members = ["charms/*"]
 
 [tool.uv.sources]
-lustre-ops = { git = "https://github.com/canonical/lustre-server-operator", subdirectory = "lustre-ops", rev = "bc5ca48b80df7c9e3a1d948b2b867ae5f372ac4c" }
+lustre-ops = { git = "https://github.com/canonical/lustre-server-operator", subdirectory = "lustre-ops", rev = "e98d3b319acaa0fc23913cbbd08f79c01d2545a4" }
 
 [tool.repository]
 
